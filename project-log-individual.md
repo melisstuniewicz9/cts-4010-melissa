@@ -2,7 +2,7 @@
 
 | Date | Time Spent | Tasks |
 | :--- | :--- | :--- |
-| Nov 26-Nov 30th | TBD | Final Document + Presentation Preparation|
+| Nov 26-Nov 30th | 15 hours | Final Document + Presentation Preparation|
 
 **Nov 27**
 * Rewrite methodology
